@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">EntreteniPlus</string>
+
+
+    <string name="titulo_inicio">EntreteniPlus</string>
+    <string name="titulo_agregar">Nueva Reseña</string>
+    <string name="titulo_editar">Editar Reseña</string>
+    <string name="titulo_nosotros">Nosotros</string>
+
+
+    <string name="menu_inicio">Inicio</string>
+    <string name="menu_agregar">Agregar</string>
+    <string name="menu_nosotros">Nosotros</string>
+
+
+    <string name="encabezado_mis_resenas">Mis Películas y Series</string>
+
+
+    <string name="lbl_poster">Póster</string>
+    <string name="btn_elegir_poster">Seleccionar póster</string>
+    <string name="btn_cambiar_poster">Cambiar póster</string>
+    <string name="hint_titulo">Título de la película o serie</string>
+    <string name="lbl_tipo">Tipo de contenido</string>
+    <string name="opcion_pelicula">Película</string>
+    <string name="opcion_serie">Serie</string>
+    <string name="hint_anio">Año de estreno</string>
+    <string name="hint_genero">Género</string>
+    <string name="lbl_calificacion">Calificación</string>
+    <string name="hint_resena">Escribe tu reseña u opinión</string>
+    <string name="btn_guardar">Guardar Reseña</string>
+    <string name="btn_actualizar">Actualizar Reseña</string>
+
+
+    <string name="desc_agregar">Agregar nueva reseña</string>
+    <string name="desc_poster">Póster de la película o serie</string>
+    <string name="desc_editar">Editar reseña</string>
+    <string name="desc_eliminar">Eliminar reseña</string>
+    <string name="desc_avatar">Ícono de integrante del equipo</string>
+
+
+    <string name="toast_guardado">Reseña guardada correctamente</string>
+    <string name="toast_actualizado">Reseña actualizada correctamente</string>
+    <string name="toast_eliminado">Reseña eliminada</string>
+    <string name="toast_poster_cargado">Póster seleccionado</string>
+    <string name="toast_error_poster">No se pudo cargar la imagen</string>
+
+
+    <string name="dialogo_campos_titulo">Campos incompletos</string>
+    <string name="dialogo_campos_mensaje">Llena título, año, género y reseña.</string>
+    <string name="dialogo_aceptar">Entendido</string>
+    <string name="dialogo_eliminar_titulo">Confirmar eliminación</string>
+    <string name="dialogo_btn_eliminar">Eliminar</string>
+    <string name="dialogo_btn_cancelar">Cancelar</string>
+    <string name="dialogo_detalle_cerrar">Cerrar</string>
+
+
+    <string name="placeholder_titulo">Título</string>
+    <string name="placeholder_meta">Película • 2024</string>
+    <string name="placeholder_genero">Género</string>
+    <string name="placeholder_resena">Aquí aparecerá tu reseña...</string>
+
+
+    <string name="nosotros_subtitulo">ACERCA DEL EQUIPO</string>
+    <string name="nosotros_app_desc">Diario personal para registrar, calificar y reseñar películas y series con pósters.</string>
+    <string name="nosotros_carrera_lbl">CARRERA Y GRUPO</string>
+    <string name="nosotros_carrera_valor">Tecnologías de la Información e Innovación Digital</string>
+    <string name="nosotros_grupo_valor">Grupo: 4°A</string>
+    <string name="nosotros_equipo_lbl">INTEGRANTES</string>
+    <string name="nombre_alan">Alan Said Valencia Quiroz</string>
+    <string name="rol_alan">Base de Datos SQLite, Temas y Pantalla Principal</string>
+    <string name="nombre_rafael">Rafael Ángel Martínez Cortés</string>
+    <string name="rol_rafael">Registro de Reseñas y Pósters desde Galería</string>
+    <string name="nombre_sergio">Sergio Ortiz Ruiz</string>
+    <string name="rol_sergio">Edición de Reseñas y Pantalla Nosotros</string>
+</resources>

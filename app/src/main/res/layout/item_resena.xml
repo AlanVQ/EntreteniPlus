@@ -1,0 +1,102 @@
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/md_theme_surfaceContainerLow"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp">
+        <ImageView
+            android:id="@+id/ivPosterItem"
+            android:layout_width="78dp"
+            android:layout_height="112dp"
+            android:background="@color/md_theme_surfaceContainerHigh"
+            android:contentDescription="@string/desc_poster"
+            android:scaleType="centerCrop"
+            app:srcCompat="@drawable/ic_poster_default" />
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <ImageView
+                    android:id="@+id/ivEditar"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_alignParentEnd="true"
+                    android:contentDescription="@string/desc_editar"
+                    app:srcCompat="@drawable/ic_editar"
+                    app:tint="@color/md_theme_primary" />
+                <ImageView
+                    android:id="@+id/ivEliminar"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_toStartOf="@id/ivEditar"
+                    android:contentDescription="@string/desc_eliminar"
+                    app:srcCompat="@drawable/ic_eliminar"
+                    app:tint="@color/md_theme_error" />
+                <TextView
+                    android:id="@+id/tvTituloItem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentStart="true"
+                    android:layout_marginEnd="8dp"
+                    android:layout_toStartOf="@id/ivEliminar"
+                    android:ellipsize="end"
+                    android:maxLines="1"
+                    android:text="@string/placeholder_titulo"
+                    android:textColor="@color/md_theme_primary"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+            </RelativeLayout>
+            <TextView
+                android:id="@+id/tvTipoAnioItem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/placeholder_meta"
+                android:textColor="@color/md_theme_onSurfaceVariant"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/tvGeneroItem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:text="@string/placeholder_genero"
+                android:textColor="@color/md_theme_secondary"
+                android:textSize="12sp" />
+            <RatingBar
+                android:id="@+id/rbCalificacionItem"
+                style="?android:attr/ratingBarStyleSmall"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:isIndicator="true"
+                android:numStars="5"
+                android:progressTint="@color/estrella_dorada"
+                android:stepSize="0.5" />
+            <TextView
+                android:id="@+id/tvResenaItem"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:ellipsize="end"
+                android:maxLines="2"
+                android:text="@string/placeholder_resena"
+                android:textColor="@color/md_theme_onSurface"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
